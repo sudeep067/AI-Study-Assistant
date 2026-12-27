@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Profile</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo"><img src="images/logo.png" alt="AI Study Assistant"><span>Study Assistant</span></div>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+<li><a href="chat-history.html">AI Chat History</a></li>
+
+<li><a href="pyq-history.html">PYQ Analyzer History</a></li>
+
+<li><a href="reports.html">Reports</a></li>
+
+<li class="active"><a href="profile.html">Profile</a></li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>User Profile</h1>
+
+<div class="profile-card">
+
+<img data-profile-avatar src="images/default_profile.png" alt="Profile photo" onerror="this.onerror=null; this.src='images/default_profile.png';">
+
+<h2 data-profile-name>User</h2>
+
+<p data-profile-role>Student</p>
+<p data-profile-bio>Add a short bio from Edit Profile.</p>
+<p><strong>Email</strong> : <span data-profile-email>Not added</span></p>
+<p><strong>Phone</strong> : <span data-profile-phone>Not added</span></p>
+
+<hr>
+
+<p><strong>Chats</strong> : <span data-profile-chats>0</span></p>
+
+<p><strong>PYQ Analysis</strong> : <span data-profile-reports>0</span></p>
+
+<p><strong>Files Analyzed</strong> : <span data-profile-files>0</span></p>
+
+<button class="edit-profile-button" type="button" id="editProfileButton">Edit Profile</button>
+<button class="logout-button" type="button" id="logoutButton">Logout</button>
+
+<form class="profile-form" id="profileForm" hidden>
+<label>Name<input name="name" required></label>
+<label>Role<input name="role" required></label>
+<label>Email<input name="email" type="email"></label>
+<label>Phone<input name="phone" type="tel"></label>
+<label>Avatar URL<input name="avatar" type="url" placeholder="https://..."></label>
+<label>Bio<textarea name="bio" rows="3"></textarea></label>
+<div class="profile-form-actions"><button type="submit">Save Changes</button><button type="button" class="cancel-profile-button" id="cancelProfileButton">Cancel</button></div>
+</form>
+
+</div>
+
+</div>
+
+<script src="js/profile.js"></script>
+</body>
+
+</html>
